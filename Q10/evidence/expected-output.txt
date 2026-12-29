@@ -1,0 +1,14 @@
+Sample expected console output (date will vary):
+Registered Arun with token 1
+Registered Meena with token 2
+Registered Ravi with token 3
+Booked: token 3, Ravi, 2026-12-29 10:30 (tele)
+Booked: token 1, Arun, 2026-12-29 11:00
+Rejected: doctor slot already booked
+Next patient: Meena | priority=5
+Next patient: Ravi | priority=3
+Next patient: Arun | priority=2
+Bill[patient=P103, base=300.00, consultation=240.00, subsidy=60.00, total=180.00]
+Daily summary: branch=MAIN, registered=3, appointments=2, waiting=0
+
+This is expected output, not evidence of a student-run test. Capture and record your actual run separately.
