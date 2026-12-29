@@ -1,0 +1,11 @@
+Test ID,Scenario,Input,Expected result,Actual result (fill after running)
+T1,Normal registration,Unique patient ID and age 30,Patient registered and positive token assigned,Not yet run by student
+T2,Senior walk-in,Age 67,Walk-in priority is 2,Not yet run by student
+T3,Emergency queue,Emergency plus ordinary patient,Emergency is called first,Not yet run by student
+T4,Appointment conflict,Same doctor/date/time twice,Second booking rejected,Not yet run by student
+T5,Invalid age,Age -1 or 121,IllegalArgumentException,Not yet run by student
+T6,Blank patient ID,Empty ID,IllegalArgumentException,Not yet run by student
+T7,Negative fee,Fee -10,IllegalArgumentException,Not yet run by student
+T8,Empty queue,No waiting patient,Returns no patient without crashing,Not yet run by student
+T9,Tele-consultation,Fee 300 and tele true,Fee becomes 240.00,Not yet run by student
+T10,Subsidy,Eligible patient and subsidy true,Tele fee 240.00 becomes 180.00,Not yet run by student
